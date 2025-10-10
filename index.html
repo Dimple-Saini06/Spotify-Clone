@@ -14,9 +14,10 @@
 </head>
 <body class="m-0 bg-black text-white overflow-hidden">
     <!-- navigation -->
-    <div class="navigation flex sticky top-0">
-        <div class="spo-icon py-[15px] ml-[25px] w-md">
+    <div class="navigation flex sticky top-0 sm:flex justify-between">
+        <div class="spo-icon py-[15px] ml-[25px] w-md flex items-center gap-1">
             <i class="fa-brands fa-spotify text-3xl"></i>
+            <div class="spotify font-bold">Spotify</div>
         </div>
 
         <div class="search-bar m-2 rounded-full bg-[#1d1c1c] ml-8 transition-transform hover:scale-[1.1] hover:bg-[#2c2c2c]">
@@ -47,11 +48,17 @@
                     <!-- <div class="friend-text text-xs font-bold bg-[#1d1c1c] p-1 rounded-sm absolute top-7 hidden">Friend Acitivity</div> -->
                 </i>
             </div>
-            <div class="rounded-full bg-[#1d1c1c] px-2 py-2 transition-transform hover:scale-[1.1]">
+            <div class="rounded-full bg-[#1d1c1c] px-2 py-2 mr-1 transition-transform hover:scale-[1.1]">
                 <div class="name rounded-full bg-orange-600 px-2 py-0.5 text-black font-bold">D
-                    <div class="hide-span text-white bg-[#1d1c1c] p-2 rounded-sm text-xs absolute top-5 hidden">dish</div>
+                    <div class="hide-span text-white bg-[#1d1c1c] p-1 rounded-sm text-xs absolute top-7 hidden">dish</div>
                 </div>   
             </div> 
+        </div>
+
+        <div class="hide-div flex justify-center items-center gap-3 mr-4">
+                <div class=" text-sm font-bold bg-white rounded-full text-black w-[80px] h-[30px] flex flex-wrap items-center justify-center">Open App</div>
+                <i class="fa-solid fa-bars text-2xl hum"></i>
+                
         </div>
     </div>
 
@@ -81,417 +88,417 @@
         </div>
 
         <!-- between part -->
-        <div class="main-content bg-[#121212] flex-1  rounded-2xl overflow-auto overflow-x-hidden">
-            <div class="sticky top-0 z-90 flex justify-start gap-2 bg-[#121212] px-[3rem] py-[1rem]">
+        <div class="main-content bg-[#121212] flex-1 rounded-2xl overflow-auto overflow-x-hidden">
+            <div class="sticky top-0 z-90 flex flex-wrap justify-start gap-2 bg-[#121212] px-[3rem] py-[1rem] max-[641px]:px-[1rem]">
                 <span class="icon all bg-white text-black text-sm px-3 py-2 rounded-full hover:bg-[#f5f7f9]">All</span>
                 <span class="icon music bg-[rgba(70,50,30,0.65)] text-sm text-white px-3 py-2 rounded-full hover:bg-[rgba(70,50,30,0.95)]">Music</span>
                 <span class="icon podcast bg-[rgba(70,50,30,0.65)] text-sm text-white px-3 py-2 rounded-full hover:bg-[rgba(70,50,30,0.95)]">Podcasts</span>
             </div>
-            <div class="px-[3rem]">
+            <div class="px-[1rem] min-[640px]:px-[3rem]">
                 <div class="mt-[1rem] flex justify-between">
                     <h3 class="text-xl font-bold">Recommended for you</h3>
-                    <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                    <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
-                <div class="card-container1 my-[0.5rem] flex gap-5">
+                <div class="card-container1 my-[0.5rem] flex gap-5 max-[640px]:gap-3">
                     <div class="card max-w-[200px]">
-                        <div class="img bg-[url(tollywood.jpg)] bg-cover bg-no-repeat size-44"></div>
+                        <div class="img bg-[url(tollywood.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                         <p class="text-sm font-bold text-gray-400">The finest set of Telugu music from the past 10...</p>
                     </div>
                     <div class="card">
-                        <div class="img bg-[url(saiyara.jpg)] bg-cover bg-no-repeat size-44"></div>
+                        <div class="img bg-[url(saiyara.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                         <p class="text-sm font-bold text-gray-400">Hottest Hindi music that India is listening to...</p>
                     </div>
                     <div class="card">
-                        <div class="img bg-[url(haryanvi.jpg)] bg-cover bg-no-repeat size-44"></div>
+                        <div class="img bg-[url(haryanvi.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                         <p class="text-sm font-bold text-gray-400">Biggest Haryanvi hits from the last 10 years...</p>
                     </div>
                     <div class="card">
-                        <div class="img bg-[url(bollywood.jpg)] bg-cover bg-no-repeat size-44"></div>
+                        <div class="img bg-[url(bollywood.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                         <p class="text-sm font-bold  text-gray-400">Bollywood Central,jab baje toh seedha dil ke...</p>
                     </div>
                     <div class="card">
-                        <div class="img bg-[url(kollywood.jpg)] bg-cover bg-no-repeat size-44"></div>
+                        <div class="img bg-[url(kollywood.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                         <p class="text-sm font-bold text-gray-400">Finest collection of tamil Music from the past 10...</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(punjab.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(punjab.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold text-gray-400">Ultimate 101 PunjabiHits with Arjan Dhillon...</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(rap.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(rap.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold text-gray-400">India's Rap Scene. cover -ARJN X KDS...</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(taklu.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(taklu.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold text-gray-400">Hottest tracks from your favorite I-Pop Icons...</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(indie.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(indie.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold text-gray-400">Best of the Indian Indie scene.Cover-Faheem...</p>
                     </div>
                 </div>
                     
                 <div class="mt-[3rem] flex justify-between">
                         <h3 class="text-xl font-bold">Episodes you might like</h3>
-                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
                 <div class="my-[0.5rem] flex gap-5">
                     <div class="card">
-                            <div class="img bg-[url(anything.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(anything.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(speak.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(speak.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(ie.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(ie.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(jocker.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(jocker.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(sadface.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(sadface.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(earth.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(earth.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(shinchan.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(shinchan.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(vocabulary.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(vocabulary.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(crime.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(crime.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                 </div>
 
                 <div class="mt-[3rem] flex justify-between">
                         <h3 class="text-xl font-bold">Recently played</h3>
-                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
                 <div class="my-[0.5rem] flex gap-5">
                     <div class="card">
-                            <div class="img bg-[url(red.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(red.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card1img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card1img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                 </div>
                 <div class="mt-[3rem] flex justify-between">
                         <h3 class="text-xl font-bold">Editor's Pick</h3>
-                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
                 <div class="my-[0.5rem] flex gap-5">
                     <div class="card">
-                            <div class="img bg-[url(all-out.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(all-out.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(trending.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(trending.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(chill.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(chill.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(1am.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(1am.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(da.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(da.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(grwm.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(grwm.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                 </div>
                 <div class="mt-[3rem] flex justify-between">
                         <h3 class="text-xl font-bold">More like THE 9TEEN</h3>
-                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
                 <div class="my-[0.5rem] flex gap-5">
                     <div class="card">
-                            <div class="img bg-[url(91.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(91.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(92.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(92.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(93.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(93.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(94.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(94.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(95.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(95.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(96.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(96.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                 </div>
 
                  <div class="mt-[3rem] flex justify-between">
                         <h3 class="text-xl font-bold">Sad songs</h3>
-                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
                 <div class="my-[0.5rem] flex gap-5">
                     <div class="card">
-                            <div class="img bg-[url(sad.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(sad.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(sad1.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(sad1.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(s2.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(s2.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(s3.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(s3.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(s4.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(s4.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(s5.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(s5.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                 </div>
 
                  <div class="mt-[3rem] flex justify-between">
                         <h3 class="text-xl font-bold">Chill</h3>
-                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
                 <div class="my-[0.5rem] flex gap-5">
                     <div class="card">
-                            <div class="img bg-[url(c1.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(c1.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(c2.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(c2.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(c3.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(c3.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(c4.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(c4.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(c5.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(c5.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(c6.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(c6.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                 </div>
 
                  <div class="mt-[3rem] flex justify-between">
                         <h3 class="text-xl font-bold">Happy</h3>
-                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
                 <div class="my-[0.5rem] flex gap-5">
                     <div class="card">
-                            <div class="img bg-[url(h1.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(h1.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(h2.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(h2.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(h3.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(h3.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(h4.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(h4.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(h5.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(h5.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(h6.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(h6.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                 </div>
 
                  <div class="mt-[3rem] flex justify-between">
                         <h3 class="text-xl font-bold">Party</h3>
-                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
                 <div class="my-[0.5rem] flex gap-5">
                     <div class="card">
-                            <div class="img bg-[url(p1.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(p1.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(p2.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(p2.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(p3.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(p3.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(p4.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(p4.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(p5.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(p5.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(p6.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(p6.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                 </div>
 
                  <div class="mt-[3rem] flex justify-between">
                         <h3 class="text-xl font-bold">Workout</h3>
-                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white">Show all</a>
+                        <a href="#" class="text-sm font-bold text-gray-400 hover:underline decoration-1 decoration-white max-md:text-xs">Show all</a>
                 </div>
-                <div class="my-[0.5rem] flex gap-5">
+                <div class="my-[0.5rem] flex gap-5 max-[641px]:mb-50">
                     <div class="card">
-                            <div class="img bg-[url(w1.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(w1.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(w2.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(w2.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(w3.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(w3.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(w4.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(w4.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(w5.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(w5.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(w6.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(w6.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(de.jpg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card2img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                     <div class="card">
-                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44"></div>
+                            <div class="img bg-[url(card3img.jpeg)] bg-cover bg-no-repeat size-44 max-md:size-35"></div>
                             <p class="text-sm font-bold mt-2 text-gray-400">Gigi Perez, Ravyn Lenae and The Maris</p>
                     </div>
                 </div>
                     <!-- footer -->
-                <div class="footer mt-20 mb-30 h-[400px]">
+                <div class="footer mt-20 mb-30 h-[400px] block max-[641px]:hidden">
                     <div class="line w-[100%] h-[10%] border-t opacity-10"></div>
-                    <div class="mt-10 flex justify-between">
-                        <div class="flex gap-20">
+                    <div class="mt-10 flex justify-between max-[1300px]:mt-0">
+                        <div class="flex gap-20 max-[1300px]:gap-10">
                             <div>
                                 <span class="text-sm font-bold">Company</span>
                                 <ul>
@@ -531,7 +538,7 @@
                             </div>
                         </div>
                         <div>
-                            <div class="flex gap-4">
+                            <div class="flex gap-4 max-[685px]:gap-2">
                                 <span class=" bg-[#1d1c1c] rounded-full p-3 flex justify-center items-center hover:bg-gray-400"><i class="fa-brands fa-instagram"></i></span>
                                 <span class=" bg-[#1d1c1c] rounded-full p-3 flex justify-center items-center hover:bg-gray-400"><i class="fa-brands fa-twitter"></i></span>
                                 <span class="bg-[#1d1c1c] rounded-full p-3 flex justify-center items-center hover:bg-gray-400"><i class="fa-brands fa-facebook"></i></span>
@@ -540,8 +547,8 @@
                     </div>
 
                     
-                    <div class="line mt-3 w-[100%] h-[10%] border-b opacity-10"></div>
-                    <div class="flex justify-between mt-10">
+                    <div class="line mt-3 w-[100%] h-[10%] border-b opacity-10 max-[970px]:mt-0"></div>
+                    <div class="flex flex-wrap justify-between mt-10 max-[974px]:mt-4 max-[1301px]:mt-0">
                         <ul class="flex gap-5">
                             <li><a>Legal</a></li>
                             <li><a>Safety & Privacy Center</a></li>
@@ -551,31 +558,36 @@
                             <li><a>Accessibility</a></li>
                         </ul>
                         <div>
-                            <i class="fa-regular fa-copyright copyright"></i>
-                            <date class="text-sm font-bold text-[#B3B3B3]">2025</date>
-                            <span class="text-sm font-bold text-[#B3B3B3]">Spotify AB</span>
+                            <i class="fa-regular fa-copyright copyright max-[941px]:text-xs"></i>
+                            <date class="text-sm font-bold text-[#B3B3B3] max-[941px]:text-xs">2025</date>
+                            <span class="text-sm font-bold text-[#B3B3B3] max-[941px]:text-xs">Spotify AB</span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+
+        <!-- playbar -->
         <div class="music-player bg-black fixed bottom-0 w-full h-[72px] px-4 flex justify-between items-center">
             <div class="flex gap-3">
-                <div class="bg-[url(saiyara.jpg)] bg-cover h-[50px] w-[50px]"></div>
+                <div class="bg-[url(saiyara.jpg)] bg-cover h-[50px] w-[50px] block
+    min-[641px]:bg-none
+    min-[1281px]:bg-[url(saiyara.jpg)]
+    min-[1281px]:bg-cover"></div>
                 <div class="flex flex-col justify-center">
-                    <a class="text-sm font-bold hover:underline">Saiyaara(From"Saiyaara")</a>
+                    <a class="text-sm font-bold hover:underline block min-[641px]:hidden min-[1281px]:block max-[640px]:text-xs">Saiyaara(From"Saiyaara")</a>
                     <div class="flex gap-1 text-xs font-bold text-[#838080] opacity-100">
-                        <a class="hover:underline hover:text-white">Tanishk Bagchi, </a>
-                        <a class="hover:underline hover:text-white">Faheem Abdullah, </a>
-                        <a class="hover:underline hover:text-white">Arslan Nizami, </a>
-                        <a class="hover:underline hover:text-white">Irshad Kamil</a>
+                        <a class="hover:underline hover:text-white block min-[641px]:hidden min-[1281px]:block max-[640px]:text-[10px]">Tanishk Bagchi<span class="invisible xl:visible">,</span> </a>
+                        <a class="hover:underline hover:text-white hidden min-[1281px]:block">Faheem Abdullah, </a>
+                        <a class="hover:underline hover:text-white hidden min-[1281px]:block">Arslan Nizami, </a>
+                        <a class="hover:underline hover:text-white hidden min-[1281px]:block">Irshad Kamil</a>
                     </div>
                 </div>
                 <div class="liked flex items-center text-[#838080] hover:text-white "><i class="fa-solid fa-circle-plus hover:scale-[1.1]"></i>
                     <span class="ad text-xs font-bold bg-[#1d1c1c] p-1 rounded-sm absolute bottom-12 hidden">Add to Liked Songs</span>
                 </div>
             </div>
-            <div>
+            <div class="player">
                 <div class="flex gap-5 justify-center items-center text-lg">
                     <div class="enable">
                         <i class="fa-solid fa-shuffle text-[#838080] hover:text-white hover:scale-[1.1]"></i>
@@ -605,7 +617,7 @@
 
                 </div>
             </div>
-            <div class="flex items-center gap-3 text-md text-[#838080]">
+            <div class="last-fot-div flex items-center gap-3 text-md text-[#838080]">
                 <div class="p-i">
                     <i class="fa-regular fa-square-caret-right  hover:text-white hover:scale-[1.1]"></i>
                     <span class="p-v text-xs font-bold bg-[#1d1c1c] text-white p-1 rounded-sm absolute bottom-12 hidden">Now playing view</span>
@@ -636,6 +648,33 @@
                 <div class="full mr-3">
                     <i class="fa-solid fa-expand hover:text-white hover:scale-[1.1]"></i>
                     <span class="screen text-xs font-bold bg-[#1d1c1c] text-white p-1 rounded-sm absolute bottom-12 hidden">Enter Full screen</span>
+                </div>
+            </div>
+
+            <div class="hide-fot-div flex justify-center items-center gap-5">
+                <i class="fa-solid fa-circle-plus text-2xl"></i>
+                <i class="fa-solid fa-computer text-2xl"></i>
+                <i class="fa-solid fa-play text-2xl"></i>
+            </div>
+
+            <div class="last-icon-fot w-full pr-10">
+                <div class="flex justify-between items-center">
+                        <div>
+                                <i class="fa-solid fa-house text-2xl"></i>
+                                <div class="text-[10px] font-bold">Home</div>
+                        </div>
+                        <div class="opacity-60 hover:opacity-100">
+                                <i class="fa-solid fa-magnifying-glass text-2xl"></i>
+                                <div class="text-[10px] font-bold">Search</div>
+                        </div>
+                        <div class="opacity-60 hover:opacity-100">
+                                <i class="fa-solid fa-sliders text-2xl ml-4"></i>
+                                <div class="text-[10px] font-bold">Your Library</div>
+                        </div>
+                        <div class="opacity-60 hover:opacity-100">
+                                <i class="fa-brands fa-spotify text-2xl ml-2"></i>
+                                <div class="text-[10px] font-bold">Premium</div>
+                        </div>
                 </div>
             </div>
         </div>

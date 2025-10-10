@@ -62,7 +62,7 @@ body i:hover{
 }
 h3{
     position:sticky;
-    left:50px;
+    left:60px;
 }
 
 .footer ul li:hover{
@@ -143,4 +143,61 @@ h3{
 }
 
 
+@media (min-width: 641px){
+    .hide-fot-div {
+        display:none;
+    }
+}
+
+@media (max-width: 1121px){
+    .sidebar{
+        display:none;
+    }
+}
+
+@media (min-width: 1530px) {
+  .hide-div {
+    display: none !important;
+  }
+}
+
+@media(max-width: 1530px){
+    .search-bar, .install, .last-nav-div{
+        display:none;
+    }
+}
+
+@media (max-width: 1281px){
+    .left, .mid, .right, .player,.music,.liked, .last-fot-div, .player,.music,.liked, .last-fot-div {
+        display:none;
+    }
+}
+
+.last-icon-fot{
+    display:none;
+}
+
+@media (min-width:641px) and (max-width:1281px){
+    .last-icon-fot{
+        display:block;
+    }
+    
+}
+
+@media (max-width:769px){
+    h3{
+        position:sticky;
+        left:20px;
+        font-size:15px;
+    }
+    
+}
+@media (max-width:941px){
+    .footer ul li{
+        font-size:11px;
+        font-weight:bold;
+        color:#B3B3B3;
+        line-height: 1.8;
+    }
+}
 
